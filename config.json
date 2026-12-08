@@ -1,1 +1,15 @@
+{
+  "akun": {
+    "username": "admin",
+    "password": "123"
+  },
+  "judulAplikasi": "Sistem Administrasi Rapat & Musyawarah",
+  "daftarMenu": [
+    { "id": "undangan", "ikon": "✉️", "nama": "Surat Undangan & Lampiran", "ket": "Buat undangan rapat dan lampirannya" },
+    { "id": "daftar-hadir", "ikon": "📋", "nama": "Daftar Hadir (Absensi)", "ket": "Tabel kehadiran peserta musyawarah" },
+    { "id": "berita-acara", "ikon": "📜", "nama": "Berita Acara Musyawarah", "ket": "Dokumen pengesahan hasil musyawarah" },
+    { "id": "notulen", "ikon": "📝", "nama": "Notulen Rapat", "ket": "Catatan jalannya diskusi & keputusan" },
+    { "id": "sk", "ikon": "⚖️", "nama": "Surat Keputusan (SK)", "ket": "SK penetapan hasil rapat & lampiran" }
+  ]
+}
 
