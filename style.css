@@ -16,7 +16,7 @@ body {
   margin: 0 auto;
 }
 
-/* KOTAK LOGIN */
+/* ================= LAYAR 1: KOTAK LOGIN ================= */
 .login-box {
   max-width: 380px;
   margin: 60px auto;
@@ -52,20 +52,26 @@ body {
   color: #374151;
 }
 
-.form-group input {
+.form-group input,
+.form-group select,
+.form-group textarea {
   width: 100%;
   padding: 10px 12px;
   border: 1px solid #d1d5db;
   border-radius: 6px;
   font-size: 14px;
+  background-color: #ffffff;
+  color: #111827;
 }
 
-.form-group input:focus {
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
   outline: none;
   border-color: #1d4ed8;
 }
 
-/* TOMBOL */
+/* ================= TOMBOL ================= */
 .btn {
   background: #1d4ed8;
   color: #ffffff;
@@ -75,7 +81,7 @@ body {
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
-  transition: 0.2s;
+  transition: background 0.2s;
 }
 
 .btn:hover {
@@ -102,7 +108,7 @@ body {
   display: none;
 }
 
-/* HALAMAN MENU UTAMA */
+/* ================= LAYAR 2: HALAMAN MENU UTAMA ================= */
 #halaman-menu {
   display: none;
 }
@@ -111,6 +117,8 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
   background: #ffffff;
   padding: 18px 24px;
   border-radius: 8px;
@@ -130,7 +138,7 @@ body {
   border-radius: 8px;
   border: 1.5px solid #e5e7eb;
   cursor: pointer;
-  transition: 0.2s;
+  transition: all 0.2s;
 }
 
 .kartu-menu:hover {
@@ -150,4 +158,3 @@ body {
   color: #6b7280;
   line-height: 1.4;
 }
-
