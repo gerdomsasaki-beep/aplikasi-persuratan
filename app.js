@@ -2,8 +2,9 @@ let dataKonfigurasi = {};
 
 window.onload = async function() {
   try {
-    const respon = await fetch('config.json');
-    onst respon = await fetch('config.json?v=2');
+    // Penanda waktu otomatis agar tidak pernah membaca file config lama
+    const respon = await fetch('config.json?t=' + Date.now());
+    dataKonfigurasi = await respon.json();
     
     document.getElementById('judul-app').innerText = dataKonfigurasi.judulAplikasi;
     tampilkanDaftarMenu();
@@ -56,7 +57,6 @@ function tampilkanDaftarMenu() {
   `).join('');
 }
 
-// SIMPAN & CEK GAMBAR KOP SURAT
 function uploadKop(event) {
   const file = event.target.files[0];
   if (!file) return;
@@ -80,7 +80,6 @@ function cekStatusKop() {
   }
 }
 
-// SIMPAN & MUAT DATA INDUK RAPAT
 function simpanDataInduk() {
   const data = {
     acara: document.getElementById("induk-acara").value,
@@ -104,5 +103,5 @@ function muatDataInduk() {
 }
 
 function pilihMenu(idMenu, namaMenu) {
-  alert("Membuka halaman: " + namaMenu + "\n(Kita akan membangun ruang kerja & pratinjau A4 untuk menu ini di langkah selanjutnya!)");
+  alert("Membuka halaman: " + namaMenu + "\n(Siap kita bangun ruang kerja cetak A4-nya!)");
 }
