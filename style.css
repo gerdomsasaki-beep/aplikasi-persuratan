@@ -1,1 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+body {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* KOTAK LOGIN */
+.login-box {
+  max-width: 380px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 8px;
+  color: #111827;
+  font-size: 22px;
+}
+
+.login-box p {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+}
+
+/* TOMBOL */
+.btn {
+  background: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #1e40af;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-logout {
+  background: #dc2626;
+  padding: 8px 16px;
+}
+
+.btn-logout:hover {
+  background: #b91c1c;
+}
+
+.error-msg {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 12px;
+  display: none;
+}
+
+/* HALAMAN MENU UTAMA */
+#halaman-menu {
+  display: none;
+}
+
+.header-menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 18px 24px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.grid-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.kartu-menu {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 8px;
+  border: 1.5px solid #e5e7eb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.kartu-menu:hover {
+  border-color: #1d4ed8;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(29, 78, 216, 0.1);
+}
+
+.kartu-menu h3 {
+  font-size: 16px;
+  color: #1d4ed8;
+  margin-bottom: 6px;
+}
+
+.kartu-menu p {
+  font-size: 13px;
+  color: #6b7280;
+  line-height: 1.4;
+}
 
