@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aplikasi Persuratan Rapat & Musyawarah</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <div class="container">
@@ -33,12 +33,12 @@
       <div class="header-menu">
         <div>
           <h2 id="judul-app" style="font-size: 20px;">Menu Utama</h2>
-          <span style="font-size: 13px; color: #6b7280;">Kertas A4 | Margin: Atas 1,27cm, Bawah 1,27cm, Kiri 2cm, Kanan 1,27cm</span>
+          <span style="font-size: 13px; color: #6b7280;">Format Cetak A4 | Margin: Atas 1,27cm, Bawah 1,27cm, Kiri 2cm, Kanan 1,27cm</span>
         </div>
         <button class="btn btn-logout" onclick="keluar()">Keluar</button>
       </div>
 
-      <!-- PANEL DATA INDUK & KOP GAMBAR -->
+      <!-- PANEL PENGATURAN KOP & DATA INDUK -->
       <div style="background:#fff; padding:20px; border-radius:8px; margin-bottom:24px; box-shadow:0 2px 6px rgba(0,0,0,0.04);">
         <h3 style="font-size:16px; margin-bottom:15px; padding-bottom:8px; border-bottom:1px solid #e5e7eb;">
           1. Pengaturan Kop Gambar & Data Induk Rapat
@@ -76,14 +76,13 @@
         </div>
       </div>
 
+      <!-- 6 KARTU MENU DOKUMEN -->
       <h3 style="font-size:16px; margin-bottom:12px;">2. Pilih Jenis Dokumen yang Ingin Dibuat</h3>
-      <div id="wadah-kartu-menu" class="grid-menu">
-        <!-- Daftar 6 kartu menu muncul otomatis dari config.json -->
-      </div>
+      <div id="wadah-kartu-menu" class="grid-menu"></div>
     </div>
 
   </div>
 
- <script src="app.js?v=2"></script>
+  <script src="app.js?v=3"></script>
 </body>
 </html>
