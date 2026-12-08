@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login & Menu Persuratan</title>
+  <title>Aplikasi Persuratan Rapat & Musyawarah</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -33,19 +33,57 @@
       <div class="header-menu">
         <div>
           <h2 id="judul-app" style="font-size: 20px;">Menu Utama</h2>
-          <span style="font-size: 13px; color: #6b7280;">Silakan pilih jenis dokumen yang ingin dibuat</span>
+          <span style="font-size: 13px; color: #6b7280;">Kertas A4 | Margin: Atas 1,27cm, Bawah 1,27cm, Kiri 2cm, Kanan 1,27cm</span>
         </div>
         <button class="btn btn-logout" onclick="keluar()">Keluar</button>
       </div>
 
+      <!-- PANEL DATA INDUK & KOP GAMBAR -->
+      <div style="background:#fff; padding:20px; border-radius:8px; margin-bottom:24px; box-shadow:0 2px 6px rgba(0,0,0,0.04);">
+        <h3 style="font-size:16px; margin-bottom:15px; padding-bottom:8px; border-bottom:1px solid #e5e7eb;">
+          1. Pengaturan Kop Gambar & Data Induk Rapat
+        </h3>
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:16px;">
+          <div>
+            <div class="form-group">
+              <label>Upload Gambar Kop Surat (Utuh)</label>
+              <input type="file" id="input-kop" accept="image/*" onchange="uploadKop(event)">
+              <small id="status-kop" style="display:block; margin-top:4px; font-size:12px;"></small>
+            </div>
+            <div class="form-group">
+              <label>Nama Kegiatan / Musyawarah</label>
+              <input type="text" id="induk-acara" placeholder="Contoh: Musyawarah Desa..." oninput="simpanDataInduk()">
+            </div>
+            <div class="form-group">
+              <label>Hari & Tanggal Rapat</label>
+              <input type="text" id="induk-tanggal" placeholder="Contoh: Rabu, 9 Desember 2026" oninput="simpanDataInduk()">
+            </div>
+          </div>
+          <div>
+            <div class="form-group">
+              <label>Waktu & Tempat Pelaksanaan</label>
+              <input type="text" id="induk-tempat" placeholder="Contoh: Pukul 09.00 WITA | Aula Kantor" oninput="simpanDataInduk()">
+            </div>
+            <div class="form-group">
+              <label>Nama Pimpinan / Ketua Penanda Tangan</label>
+              <input type="text" id="induk-ketua" placeholder="Contoh: H. Ahmad Fauzi, S.Pd" oninput="simpanDataInduk()">
+            </div>
+            <div class="form-group">
+              <label>Jabatan Penanda Tangan</label>
+              <input type="text" id="induk-jabatan" placeholder="Contoh: Ketua Panitia" oninput="simpanDataInduk()">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="font-size:16px; margin-bottom:12px;">2. Pilih Jenis Dokumen yang Ingin Dibuat</h3>
       <div id="wadah-kartu-menu" class="grid-menu">
-        <!-- Daftar menu akan muncul otomatis di sini dari config.json -->
+        <!-- Daftar 6 kartu menu muncul otomatis dari config.json -->
       </div>
     </div>
 
   </div>
 
-  <script src="app.js"></script>
+ <script src="app.js?v=2"></script>
 </body>
 </html>
-
