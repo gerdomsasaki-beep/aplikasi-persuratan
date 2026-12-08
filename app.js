@@ -3,7 +3,7 @@ let dataKonfigurasi = {};
 window.onload = async function() {
   try {
     const respon = await fetch('config.json');
-    dataKonfigurasi = await respon.json();
+    onst respon = await fetch('config.json?v=2');
     
     document.getElementById('judul-app').innerText = dataKonfigurasi.judulAplikasi;
     tampilkanDaftarMenu();
