@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aplikasi Persuratan Rapat & Musyawarah</title>
-  <link rel="stylesheet" href="style.css?v=10">
+  <title>Aplikasi Persuratan BPD</title>
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
   <div class="container">
     
     <!-- LAYAR 1: FORM LOGIN -->
-    <div id="halaman-login" class="login-box">
+    <div id="halaman-login" class="login-box no-print">
       <h2>Login Sistem</h2>
       <p>Masukkan username dan password untuk membuka menu surat.</p>
       
@@ -29,7 +29,7 @@
     </div>
 
     <!-- LAYAR 2: HALAMAN MENU UTAMA -->
-    <div id="halaman-menu">
+    <div id="halaman-menu" class="no-print">
       <div class="header-menu">
         <div>
           <h2 id="judul-app" style="font-size: 20px;">Menu Utama</h2>
@@ -51,26 +51,26 @@
               <small id="status-kop" style="display:block; margin-top:4px; font-size:12px;"></small>
             </div>
             <div class="form-group">
-              <label>Nama Kegiatan / Musyawarah</label>
+              <label>Nama Acara / Judul Musyawarah</label>
               <input type="text" id="induk-acara" placeholder="Contoh: Musyawarah Desa..." oninput="simpanDataInduk()">
             </div>
             <div class="form-group">
-              <label>Hari & Tanggal Rapat</label>
+              <label>Hari, Tanggal</label>
               <input type="text" id="induk-tanggal" placeholder="Contoh: Rabu, 9 Desember 2026" oninput="simpanDataInduk()">
             </div>
           </div>
           <div>
             <div class="form-group">
-              <label>Waktu & Tempat Pelaksanaan</label>
-              <input type="text" id="induk-tempat" placeholder="Contoh: Pukul 09.00 WITA | Aula Kantor" oninput="simpanDataInduk()">
+              <label>Jam Mulai (Wita)</label>
+              <input type="text" id="induk-jam" placeholder="Contoh: 09.00" oninput="simpanDataInduk()">
             </div>
             <div class="form-group">
-              <label>Nama Pimpinan / Ketua Penanda Tangan</label>
-              <input type="text" id="induk-ketua" placeholder="Contoh: H. Ahmad Fauzi, S.Pd" oninput="simpanDataInduk()">
+              <label>Tempat Pelaksanaan</label>
+              <input type="text" id="induk-tempat" placeholder="Contoh: Aula Kantor Desa Gondang" oninput="simpanDataInduk()">
             </div>
             <div class="form-group">
-              <label>Jabatan Penanda Tangan</label>
-              <input type="text" id="induk-jabatan" placeholder="Contoh: Ketua Panitia" oninput="simpanDataInduk()">
+              <label>Nama Ketua BPD</label>
+              <input type="text" id="induk-ketua" placeholder="Ketik nama lengkap & gelar Ketua BPD..." oninput="simpanDataInduk()">
             </div>
           </div>
         </div>
@@ -81,8 +81,23 @@
       <div id="wadah-kartu-menu" class="grid-menu"></div>
     </div>
 
+    <!-- LAYAR 3: RUANG KERJA EDITOR DOKUMEN -->
+    <div id="halaman-editor">
+      <div class="header-menu no-print">
+        <button class="btn btn-secondary" onclick="kembaliKeMenu()">← Kembali ke Menu Utama</button>
+        <button class="btn btn-success" onclick="window.print()">🖨️ Cetak / Simpan PDF (A4)</button>
+      </div>
+
+      <div class="editor-layout">
+        <div class="panel-input no-print" id="wadah-form-editor"></div>
+        <div class="area-pratinjau">
+          <div id="kertas-cetak" class="kertas-a4"></div>
+        </div>
+      </div>
+    </div>
+
   </div>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>
